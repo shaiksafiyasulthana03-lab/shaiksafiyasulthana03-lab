@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Shaik Safiya Sulthana 👋
 
-<!--
-**shaiksafiyasulthana03-lab/shaiksafiyasulthana03-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student  
+🐍 Learning Python Programming  
+💡 Interested in Artificial Intelligence and Machine Learning  
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Basic Data Structures
+- Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Algorithms
+- Machine Learning
+- Python Projects
+
+## Goals
+- Build strong Python projects
+- Contribute to open source
+- Get internships in top tech companies
